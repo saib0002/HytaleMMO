@@ -1,0 +1,25 @@
+{
+    "Group": "saib0002",
+    "Name": "HytaleMMO",
+    "Version": "0.1.0",
+    "Description": "RuneScape-style earn-by-doing skills with levels 1-999, perks, and an XP API for other mods.",
+    "Authors": [
+        {
+            "Name": "saib0002"
+        }
+    ],
+    "Website": "https://github.com/saib0002/HytaleMMO",
+    "ServerVersion": ">=0.7.0 <0.8.0",
+    "Dependencies": {
+        "Hytale:EntityModule": "*",
+        "Hytale:DamageModule": "*"
+    },
+    "OptionalDependencies": {
+        "dev.rm20:AnglersAlmanac": "*",
+        "Alechilles:Alec's Tamework!": "*",
+        "Ziggfreed:RpgStations": "*"
+    },
+    "DisabledByDefault": false,
+    "IncludesAssetPack": false,
+    "Main": "com.saib.hytalemmo.HytaleMMO"
+}
